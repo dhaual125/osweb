@@ -1,0 +1,44 @@
+/* Fix for scrolling issues on Framer website */
+
+/* Enable scrolling on all devices */
+html, body {
+    overflow: auto !important;
+    height: auto !important;
+    scroll-behavior: smooth !important;
+}
+
+/* Fix for mobile scrolling */
+@media (max-width: 809px) {
+    html, body {
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+    
+    .framer-eFQOi.framer-5h5igg {
+        overflow: visible !important;
+    }
+}
+
+/* Ensure main container allows scrolling */
+#main {
+    overflow: visible !important;
+    height: auto !important;
+}
+
+/* Fix for Lenis smooth scroll conflicts */
+.lenis.lenis-smooth {
+    scroll-behavior: smooth !important;
+    overflow: auto !important;
+}
+
+/* Ensure page content is scrollable */
+[data-framer-component-type="Page"] {
+    overflow: visible !important;
+    height: auto !important;
+}
+
+/* Fix for any fixed positioning issues */
+.framer-eFQOi .framer-1bzd7at-container {
+    position: absolute !important;
+}
